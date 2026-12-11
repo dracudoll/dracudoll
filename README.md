@@ -4,11 +4,23 @@
 
 Santiago, Chile · Duoc UC (2022–2026)
 
+### Español
+
 He finalizado las asignaturas de Ingeniería en Informática y aprobado mi proyecto de título. Actualmente busco realizar mi práctica profesional en el área de tecnologías de la información.
 
 Me interesa desarrollar soluciones que integren software, datos y experiencia de usuario. Durante mi formación he trabajado en proyectos de desarrollo web y móvil, inteligencia artificial, inteligencia de negocios, ciberseguridad y aseguramiento de calidad de software.
 
-## Proyecto destacado
+### English
+
+**Computer Engineering | Software development · Data · Cloud technologies**
+
+I have completed my Computer Engineering coursework at Duoc UC and successfully defended my capstone project. I am currently seeking an IT internship to complete my professional training.
+
+My interests include building solutions that bring together software, data and user experience. My academic projects span web and mobile development, artificial intelligence, business intelligence, cybersecurity and software quality assurance.
+
+---
+
+## Proyecto destacado / Featured project
 
 ### Athletix — Plataforma de gestión deportiva
 
@@ -19,7 +31,7 @@ Proyecto de título desarrollado en equipo, orientado a centralizar la gestión 
 - Arquitectura con React, Capacitor, Supabase, PostgreSQL y Edge Functions en TypeScript.
 - Funcionalidades de gestión deportiva, nutrición, geolocalización y comunicación en tiempo real.
 
-## Competencias técnicas
+## Competencias técnicas / Technical skills
 
 | Área | Tecnologías y herramientas |
 | --- | --- |
@@ -31,7 +43,7 @@ Proyecto de título desarrollado en equipo, orientado a centralizar la gestión 
 | Seguridad y calidad | Linux, Bash, RLS, pruebas funcionales, gestión de defectos |
 | Herramientas y metodologías | Git, GitHub, Scrum, CRISP-DM |
 
-## Portafolio académico
+## Portafolio académico / Academic portfolio
 
 | Proyecto | Enfoque |
 | --- | --- |
@@ -51,6 +63,6 @@ Los proyectos corresponden a trabajos realizados durante mi formación, tanto in
 
 ---
 
-**Actualmente en búsqueda de práctica profesional en informática.**
+**En búsqueda de práctica profesional en informática / Seeking an IT internship.**
 
-[Explorar repositorios públicos](https://github.com/dracudoll?tab=repositories)
+[Explorar repositorios públicos / Browse public repositories](https://github.com/dracudoll?tab=repositories)
